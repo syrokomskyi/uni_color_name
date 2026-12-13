@@ -23,10 +23,10 @@ environment:
 dependencies:
   uni_color_model:
     ^0.2.0
-    #path: ../uni_color_model
+    #path: ../uni-color-model
   uni_color_palette:
     ^0.2.1
-    #path: ../uni_color_palette
+    #path: ../uni-color-palette
 
 dev_dependencies:
   lints: ^3.0.0
