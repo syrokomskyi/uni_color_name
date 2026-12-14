@@ -35,6 +35,3 @@ dev_dependencies:
 screenshots:
   - description: "UniColorName demo"
     path: images/screenshots/zeplin_palette.webp
-
-dependency_overrides:
-  wfile: ^0.5.4
