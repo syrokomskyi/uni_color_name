@@ -35,8 +35,10 @@ class UniColorName<T extends num> extends ColorName<T, UniPalette<T>> {
     for (final c in palette.list) {
       if (!color.sameModel(c)) {
         // TODO(sign): Convert between models.
-        throw UnimplementedError('Different models.'
-            ' ${color.model} != ${c.model}');
+        throw UnimplementedError(
+          'Different models.'
+          ' ${color.model} != ${c.model}',
+        );
       }
 
       // match with precission
