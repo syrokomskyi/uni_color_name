@@ -381,18 +381,18 @@ packages:
     dependency: "direct main"
     description:
       name: uni_color_model
-      sha256: "1e60e7823033df0e413cda4e4e87dc7e972e2205151c1b4e760e80b5ab71e884"
+      sha256: "1fee6f5c3297c63764db2c768088ff28891dd9d8d30e9c25def161fc6d9ddbac"
       url: "https://pub.dev"
     source: hosted
-    version: "1.1.0"
+    version: "1.1.1"
   uni_color_palette:
     dependency: "direct main"
     description:
       name: uni_color_palette
-      sha256: "31ab2579e974a0f170955a13d52cac6e26555fe28dd93ecd18c4e30fd6331ec2"
+      sha256: "3ae6373f3b89789a80a6265f34820f2a72a304c87f53ec3db18f842b14789c85"
       url: "https://pub.dev"
     source: hosted
-    version: "1.1.0"
+    version: "1.1.1"
   vector_math:
     dependency: transitive
     description:
