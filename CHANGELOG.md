@@ -9,7 +9,8 @@ All notable changes to this project are documented here. Entries are grouped by 
 ### Changed
 
 - Advanced the package to the 1.x stabilization baseline as part of the fleet-wide major version reset.
-- Widened the `uni_color_model` and `uni_color_palette` constraints to accept both the previously published 0.x lines and the 1.x stabilization line.
+- Narrowed the `uni_color_model` and `uni_color_palette` constraints to the 1.x stabilization line for publication because their APIs are re-exported.
+- Corrected repository and documentation links to the current GitHub namespace and `warpgogol.com` publisher.
 - Corrected the fleet-internal dependency constraint form so package resolution reads it as a version constraint rather than a nested empty mapping.
 
 ## 0.7.0

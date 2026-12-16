@@ -2,7 +2,7 @@ name: uni_color_name
 description: >-
   Identifies the value of a color by name and vice versa. Knows over 1000 color names.
   The easy-to-use and well-tested library for fuzzy search.
-repository: https://github.com/signmotion/uni_color_name
+repository: https://github.com/syrokomskyi/uni_color_name
 topics:
   - identify
   - color
@@ -21,9 +21,9 @@ environment:
   sdk: ">=3.0.0 <4.0.0"
 
 dependencies:
-  uni_color_model: ">=0.2.0 <2.0.0"
+  uni_color_model: ^1.0.0
   #path: ../uni_color_model
-  uni_color_palette: ">=0.2.1 <2.0.0"
+  uni_color_palette: ^1.0.0
   #path: ../uni_color_palette
 
 dev_dependencies:

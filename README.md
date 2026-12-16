@@ -1,24 +1,24 @@
 # Uni(fying) Color Name
 
-![Cover - Unifying Color Name](https://raw.githubusercontent.com/signmotion/uni_color_name/master/images/cover.webp)
+![Cover - Unifying Color Name](https://raw.githubusercontent.com/syrokomskyi/uni_color_name/master/images/cover.webp)
 
 [![GitHub License](https://img.shields.io/badge/license-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![Pub Package](https://img.shields.io/pub/v/uni_color_name.svg?logo=dart&logoColor=00b9fc&color=blue)](https://pub.dartlang.org/packages/uni_color_name)
-[![Code Size](https://img.shields.io/github/languages/code-size/signmotion/uni_color_name?logo=github&logoColor=white)](https://github.com/signmotion/uni_color_name)
-[![Publisher](https://img.shields.io/pub/publisher/uni_color_name)](https://pub.dev/publishers/syrokomskyi.com)
+[![Code Size](https://img.shields.io/github/languages/code-size/syrokomskyi/uni_color_name?logo=github&logoColor=white)](https://github.com/syrokomskyi/uni_color_name)
+[![Publisher](https://img.shields.io/pub/publisher/uni_color_name)](https://pub.dev/publishers/warpgogol.com)
 
-[![Build Status](https://img.shields.io/github/actions/workflow/status/signmotion/uni_color_name/dart-ci.yml?logo=github-actions&logoColor=white)](https://github.com/signmotion/uni_color_name/actions)
-[![Pull Requests](https://img.shields.io/github/issues-pr/signmotion/uni_color_name?logo=github&logoColor=white)](https://github.com/signmotion/uni_color_name/pulls)
-[![Issues](https://img.shields.io/github/issues/signmotion/uni_color_name?logo=github&logoColor=white)](https://github.com/signmotion/uni_color_name/issues)
+[![Build Status](https://img.shields.io/github/actions/workflow/status/syrokomskyi/uni_color_name/dart-ci.yml?logo=github-actions&logoColor=white)](https://github.com/syrokomskyi/uni_color_name/actions)
+[![Pull Requests](https://img.shields.io/github/issues-pr/syrokomskyi/uni_color_name?logo=github&logoColor=white)](https://github.com/syrokomskyi/uni_color_name/pulls)
+[![Issues](https://img.shields.io/github/issues/syrokomskyi/uni_color_name?logo=github&logoColor=white)](https://github.com/syrokomskyi/uni_color_name/issues)
 [![Pub Score](https://img.shields.io/pub/points/uni_color_name?logo=dart&logoColor=00b9fc)](https://pub.dev/packages/uni_color_name/score)
 
-Extends [UniColorModel](https://github.com/signmotion/uni_color_model) to detect the value of a color by name and vice versa. Knows over 1000 color names. Uses a variety of approaches to calculate distance for fuzzy search.
-The easy-to-use and [well-tested](https://github.com/signmotion/uni_color_name/tree/master/test) package.
+Extends [UniColorModel](https://github.com/syrokomskyi/uni_color_model) to detect the value of a color by name and vice versa. Knows over 1000 color names. Uses a variety of approaches to calculate distance for fuzzy search.
+The easy-to-use and [well-tested](https://github.com/syrokomskyi/uni_color_name/tree/master/test) package.
 Feel free to use it in your awesome projects.
 
 Share some ❤️ and star repo to support the project.
 
-[<img src="https://raw.githubusercontent.com/signmotion/uni_color_model/master/images/dependencies.webp"/>](https://raw.githubusercontent.com/signmotion/uni_color_model/master/images/dependencies.webp)
+[<img src="https://raw.githubusercontent.com/syrokomskyi/uni_color_model/master/images/dependencies.webp"/>](https://raw.githubusercontent.com/syrokomskyi/uni_color_model/master/images/dependencies.webp)
 
 | Android | iOS | Linux | MacOS | Windows |              |
 | :-----: | :-: | :---: | :---: | :-----: | :----------- |
@@ -43,11 +43,11 @@ forrest green
 
 See also package [UniColorPalette](https://pub.dev/packages/uni_color_palette), `example/all_palettes` and `example/all_colors` folders with Flutter examples that visualize palettes.
 
-[<img src="https://raw.githubusercontent.com/signmotion/uni_color_name/master/images/screenshots/zeplin_palette.webp" width="600"/>](https://raw.githubusercontent.com/signmotion/uni_color_name/master/images/screenshots/zeplin_palette.webp)
+[<img src="https://raw.githubusercontent.com/syrokomskyi/uni_color_name/master/images/screenshots/zeplin_palette.webp" width="600"/>](https://raw.githubusercontent.com/syrokomskyi/uni_color_name/master/images/screenshots/zeplin_palette.webp)
 
 ## Available Colors
 
-Knows **all** colors defined in [UniColorPalette](https://github.com/signmotion/uni_color_palette).
+Knows **all** colors defined in [UniColorPalette](https://github.com/syrokomskyi/uni_color_palette).
 
 <details>
   <summary>For example, the colors from the palette "Zeplin":</summary>
@@ -69,7 +69,7 @@ If this is your first contribution, I'll leave you with some of the best links I
 - [Summer Guide from Google](https://youtu.be/qGTQ7dEZXZc).
 
 The package **UniColorName** is open-source, stable and well-tested. Development happens on
-[GitHub](https://github.com/signmotion/uni_color_name). Feel free to report issues
+[GitHub](https://github.com/syrokomskyi/uni_color_name). Feel free to report issues
 or create a pull-request there.
 
 General questions are best asked on
