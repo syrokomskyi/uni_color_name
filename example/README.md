@@ -1,22 +1,24 @@
 # Example
 
-See also the package [UniColorPalette](https://github.com/syrokomskyi/uni_color_palette) `example/all_palettes` folder with Flutter example that visualize palette.
+This example demonstrates `uni_color_name` in a single-file Dart program: exact lookup in both directions against the Zeplin palette.
 
-## Getting Started
+## Prerequisites
 
-This is a starting point for the examples of this package.
+- A Dart SDK matching the package constraint in `pubspec.yaml`.
+- Package dependencies installed in the repository root.
 
-A few resources to get you started if this is your first project.
+## Run
 
-### Dart
+From the package repository root:
 
-- [Get the Dart SDK](https://dart.dev/get-dart)
-- [Online documentation](https://dart.dev/guides)
-- [Learn Dart in Y minutes](https://learnxinyminutes.com/docs/dart)
+```sh
+dart pub get
+dart run example/main.dart
+```
 
-### Flutter
+Expected output:
 
-- [Lab: Write your first Flutter app](https://flutter.dev/docs/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://flutter.dev/docs/cookbook)
-- [Online documentation](https://flutter.dev/doc)
-- [The ultimate Flutter resources](https://github.com/yassine-bennkhay/Ultimate-Flutter-Resources)
+```text
+1393670
+forrest green
+```

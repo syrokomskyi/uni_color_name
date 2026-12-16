@@ -4,6 +4,14 @@ All notable changes to this project are documented here. Entries are grouped by 
 
 ## Unreleased
 
+## 1.1.1
+
+### Changed
+
+- Rebuilt the README and supporting documentation through `dart_flutter_fresher` according to the Warpgogol documentation standard, including exact-lookup and nearest-color examples, palette-scoping and distance-metric boundaries, provenance notes, and package-specific agent prompts.
+- Corrected the pubspec description so it no longer overclaims fuzzy search behavior.
+- Made the root example deterministic by printing the numeric RGB value and exact reverse name lookup.
+
 ## 1.1.0
 
 ### Changed

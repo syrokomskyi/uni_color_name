@@ -1,7 +1,6 @@
 name: uni_color_name
 description: >-
-  Identifies the value of a color by name and vice versa. Knows over 1000 color names.
-  The easy-to-use and well-tested library for fuzzy search.
+  Look up color values by name, exact names by color value, and nearest colors in curated palettes.
 repository: https://github.com/syrokomskyi/uni_color_name
 topics:
   - identify
@@ -15,7 +14,7 @@ topics:
 # You can calculate the number version code by this formula:
 #   code = m[A]jor * 100 * 100 + m[I]nor * 100 + [P]atch
 # Otherwise: +AAIIPP
-version: 1.1.0
+version: 1.1.1
 
 environment:
   sdk: ">=3.14.0 <4.0.0"
